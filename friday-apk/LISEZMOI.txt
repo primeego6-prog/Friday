@@ -1,0 +1,15 @@
+FRIDAY - projet APK (compilé automatiquement par GitHub)
+
+1) Créez un compte gratuit sur github.com, puis un nouveau dépôt (New repository), nom : friday.
+2) Dans le dépôt : "uploading an existing file" (ou Add file > Upload files).
+   Glissez TOUT le contenu de ce dossier décompressé (www, resources, .github, package.json,
+   capacitor.config.json). Cliquez "Commit changes".
+   Si le dossier .github n'est pas envoyé : Add file > Create new file, nom
+   ".github/workflows/build-apk.yml", et collez le contenu du fichier du même nom.
+3) Onglet "Actions" : attendez la coche verte (5 à 10 minutes).
+4) Cliquez sur l'exécution terminée, en bas "Artifacts" > FRIDAY-apk : téléchargez, décompressez
+   pour obtenir app-debug.apk.
+5) Copiez l'APK sur le téléphone et ouvrez-le (autorisez l'installation depuis cette source).
+
+Dans l'appli : "Enregistrer" et les exports ouvrent le menu de partage Android (choisissez
+Fichiers, Drive, etc.). Aucune connexion n'est nécessaire : tout est inclus dans l'APK.
